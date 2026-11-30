@@ -737,7 +737,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "9",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -751,7 +751,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "10",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3383,7 +3383,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3397,7 +3397,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3411,7 +3411,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -3425,7 +3425,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "1",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -14191,7 +14191,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "35",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -14219,7 +14219,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "11",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -14317,7 +14317,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "37",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -14359,7 +14359,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "18",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -19147,7 +19147,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "14",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -19161,7 +19161,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "12",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -19175,7 +19175,7 @@
     "HasDetailedShaftDBRecord": "1",
     "ShaftDBRecordCount": "7",
     "ReferenceOnlyFlag": "0",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "ShaftDB",
     "Notes": ""
   },
@@ -35135,7 +35135,7 @@
     "HasDetailedShaftDBRecord": "0",
     "ShaftDBRecordCount": "0",
     "ReferenceOnlyFlag": "1",
-    "ClubTypes": "Driver",
+    "ClubTypes": "Wood",
     "SourceStatus": "Reviewed Claude Research 2026-08",
     "Notes": "Reviewed Claude candidate. XXIO's proprietary shaft used as the sole stock shaft throughout the 2025 XXIO Prime driver/fairway/hybrid/iron lineup; no matching entry exists in ShaftFamilyDB."
   },
