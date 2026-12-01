@@ -2,9 +2,9 @@
   "version": "Phase 2C DB Snapshot",
   "sourceWorkbook": "Supabase FIS Data Manager",
   "sourceHeadWorkbook": "Supabase FIS Data Manager",
-  "shaftRows": 3191,
-  "headRows": 975,
-  "generatedAt": "2026-09-24",
-  "generatedAtUtc": "2026-09-24T14:48:05.397Z",
+  "shaftRows": 3244,
+  "headRows": 1095,
+  "generatedAt": "2026-12-01",
+  "generatedAtUtc": "2026-12-01T18:23:32.823Z",
   "phase": "2C SRT Database Snapshot"
 }
